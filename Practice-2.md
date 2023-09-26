@@ -3,6 +3,9 @@ MAIN HEADING
 |SI. no|NAME|B DIVISION|
 |-----------|-------|----|
 |1 | VINAYAK| B|
+|2|AMAN|B|
+
+
 ## HEADING 2
 KLEE
 ### HEADING 3
