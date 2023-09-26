@@ -1,1 +1,3 @@
-Welcome to the Practice-1 wiki!
+NAME:-VINAYAK S HOOLI
+AGE:-19
+CITY:-BELAGAVI 
